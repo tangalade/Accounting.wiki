@@ -1,0 +1,1 @@
+A web-based budgeting system. Developed to experiment with PHP and Javascript.
